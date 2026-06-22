@@ -116,6 +116,18 @@ export function AppShell({ children }: { children: ReactNode }) {
         </nav>
 
         <main className="flex-1 overflow-x-hidden p-4 md:p-8">{children}</main>
+
+        <footer className="border-t border-border py-4 text-center text-xs text-muted-foreground">
+          Made by{" "}
+          <a
+            href="https://www.instagram.com/aashishverma_28"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-foreground hover:underline transition-colors hover:text-primary"
+          >
+            Aashish Verma
+          </a>
+        </footer>
       </div>
     </div>
   );
